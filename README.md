@@ -1,6 +1,20 @@
 # Dietary Patterns and Cardiovascular Health
 **Denise Young · Python portfolio project · CDC NHANES / USDA FPED 2017–2018**
 
+## Analysis Visualizations
+
+### Fiber Intake and Cholesterol
+
+[![Fiber intake and cholesterol chart](fiber_cholesterol.png)](fiber_cholesterol.png)
+
+### Plant-Based Diet Score and Blood Pressure
+
+[![Plant-based diet score and blood pressure chart](plant_score_blood_pressure.png)](plant_score_blood_pressure.png)
+
+### Model Comparison
+
+[![Model comparison chart](model_comparison.png)](model_comparison.png)
+
 A reproducible public-health analytics workflow that links dietary recalls, laboratory measurements, blood-pressure examinations, demographics, and medication questionnaires. It demonstrates Python data integration and validation while reporting both near-null findings and model-dependent associations.
 
 ## What this project demonstrates
