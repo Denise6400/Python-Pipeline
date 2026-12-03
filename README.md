@@ -21,7 +21,7 @@ A reproducible public-health analytics workflow that links dietary recalls, labo
 - Ingesting SAS XPT and SAS7BDAT data with pandas; safely reading an embedded 7-Zip archive without executing it.
 - Joining seven CDC files and one USDA file using participant IDs and one-to-one cardinality checks.
 - Aggregating one-to-many prescription records without duplicating participants.
-- Handling missingness, eligibility criteria, and questionnaire skip patterns explicitly.
+- Explicitly handling missingness, eligibility criteria, and questionnaire skip patterns.
 - Engineering an energy-adjusted, rank-based dietary feature.
 - Comparing unweighted correlations and weighted regression coefficients.
 - Exporting reproducible charts, aggregate CSVs, validation checks, source hashes, and software versions.
